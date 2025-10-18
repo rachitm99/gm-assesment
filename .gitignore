@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+.env
+.venv
+
+# Node
+node_modules/
+.next/
+.env.local
+
+# VSCode
+.vscode/
+
+# Mac/Win
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+
+# Coverage & reports
+coverage/
+.coverage*
+reports/
